@@ -1,0 +1,37 @@
+{
+  "nome_familia": "Família Vieira",
+  "membros": [
+    {
+      "id": "alexandre",
+      "nome": "Alexandre da Silva Vieira",
+      "nascimento": "1983-01-28",
+      "signo": "Aquário",
+      "papel": "pai",
+      "emoji": "👨"
+    },
+    {
+      "id": "renata",
+      "nome": "Renata Lais Ferri Vieira",
+      "nascimento": "1986-04-29",
+      "signo": "Touro",
+      "papel": "mãe",
+      "emoji": "👩"
+    },
+    {
+      "id": "joao",
+      "nome": "João Vitor Ferri Vieira",
+      "nascimento": "2014-05-31",
+      "signo": "Gêmeos",
+      "papel": "filho",
+      "emoji": "👦"
+    },
+    {
+      "id": "isabela",
+      "nome": "Isabela Ferri Vieira",
+      "nascimento": "2017-03-01",
+      "signo": "Peixes",
+      "papel": "filha",
+      "emoji": "👧"
+    }
+  ]
+}

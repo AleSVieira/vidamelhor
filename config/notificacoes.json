@@ -1,0 +1,25 @@
+{
+  "ativas": true,
+  "diarias": [
+    {"horario": "07:00", "mensagem": "Bom dia, Alexandre! Beba água, respire e escolha suas 3 prioridades do dia.", "ativa": true},
+    {"horario": "08:00", "mensagem": "Quais são as 3 coisas mais importantes de hoje?", "ativa": true},
+    {"horario": "10:30", "mensagem": "Como está seu humor agora? Respire antes de responder no impulso.", "ativa": true},
+    {"horario": "12:00", "mensagem": "Almoce com calma. Evite resolver problema sério com fome ou irritação.", "ativa": true},
+    {"horario": "15:30", "mensagem": "Você está carregando algo que não é seu? Faça uma pausa de 2 minutos.", "ativa": true},
+    {"horario": "18:30", "mensagem": "Revise escola, atividades, mochila, provas e compromissos das crianças.", "ativa": true},
+    {"horario": "20:30", "mensagem": "Check-in familiar: o que temos amanhã? Alguém precisa de ajuda?", "ativa": true},
+    {"horario": "21:30", "mensagem": "Reduza tela, organize amanhã e proteja seu sono.", "ativa": true},
+    {"horario": "22:00", "mensagem": "O que você carregou hoje que não era seu? O que pode soltar?", "ativa": true}
+  ],
+  "semanais": [
+    {"dia": "domingo", "horario": "18:00", "mensagem": "Planejamento da semana: família, trabalho, crianças, saúde, casal e autocuidado."},
+    {"dia": "segunda", "horario": "07:00", "mensagem": "Semana nova. Não tente resolver tudo. Escolha direção."},
+    {"dia": "quarta", "horario": "20:30", "mensagem": "Check do casal: existe algo acumulando que precisa ser conversado com calma?"},
+    {"dia": "sexta", "horario": "18:00", "mensagem": "Revisar escola, provas, trabalhos, esportes e agenda das crianças."},
+    {"dia": "sabado", "horario": "09:00", "mensagem": "Momento seu: separe 30 a 60 minutos para algo que recarrega sua energia."}
+  ],
+  "mensais": [
+    {"dia": 1, "mensagem": "Revisão do mês: saúde, exames, finanças, família, casal, lazer e metas pessoais."},
+    {"dia": 15, "mensagem": "Check de energia: o que está drenando você este mês?"}
+  ]
+}

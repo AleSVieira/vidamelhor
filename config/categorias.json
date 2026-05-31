@@ -1,0 +1,18 @@
+{
+  "tipos_compromisso": [
+    "Escola", "Prova", "Trabalho escolar", "Esporte", "Consulta médica",
+    "Dentista", "Aniversário", "Feriado", "Passeio", "Viagem",
+    "Reunião de pais", "Lazer", "Momento de casal", "Tempo individual",
+    "Compromisso pessoal", "Outro"
+  ],
+  "pessoas": ["Alexandre", "Renata", "João Vitor", "Isabela", "Família"],
+  "prioridades": ["Alta", "Média", "Baixa"],
+  "status": ["Pendente", "Confirmado", "Feito", "Remarcado", "Cancelado"],
+  "alimentacao": ["Boa", "Regular", "Ruim"],
+  "niveis_atividade": [
+    "Nenhuma",
+    "Leve (caminhada)",
+    "Moderada (30-45min)",
+    "Intensa (1h+)"
+  ]
+}

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+.env/
+
+# Streamlit cache
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dados pessoais sensíveis (manter fora do repositório público)
+# Descomente as linhas abaixo se preferir não subir seus dados pessoais:
+# data/humor_energia.json
+# data/agenda_familiar.json
+# data/atividades_criancas.json
+# data/casal.json
+# data/casal_pendencias.json
+# data/saude.json
+# data/espiritualidade.json
+# data/meditacoes.json
+# data/momentos_casal.json
+# data/saude_exames.json
+# data/saude_sintomas.json
+# data/prioridades_diarias.json
+
+# Logs
+*.log
